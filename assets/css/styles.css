@@ -248,6 +248,15 @@ button { font: inherit; }
   box-decoration-break: clone;
 }
 
+/* On the black finish the baseline band would sit cream-on-orange, so paint a
+   solid lit swatch and print dark ink on top for a legible highlight. */
+html[data-finish="black"] .marker {
+  background-image: linear-gradient(var(--color-orange-soft), var(--color-orange-soft));
+  color: var(--color-on-orange);
+  padding: 0.04em 0.14em;
+  border-radius: 0.14em;
+}
+
 /* ---------- Layout ------------------------------------------------------- */
 .rack {
   width: 100%;
